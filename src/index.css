@@ -1,0 +1,54 @@
+:root {
+  --paper: #fffef9;
+  --paper-dim: #f3f1e8;
+  --ink: #171a18;
+  --muted: #5f665f;
+  --teal: #117e7c;
+  --teal-soft: #dff3ee;
+  --amber: #e0a42d;
+  --amber-soft: #fff0c9;
+  --red: #c44738;
+  --red-soft: #ffe0d8;
+  --green: #258457;
+  --green-soft: #def4e8;
+  --mono: 'SFMono-Regular', 'Cascadia Code', 'Liberation Mono', Menlo, monospace;
+  font-family:
+    Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  background: var(--paper);
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+button,
+textarea {
+  letter-spacing: 0;
+}
+
+button:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid var(--teal);
+  outline-offset: 3px;
+}
+
+::selection {
+  background: var(--amber-soft);
+  color: var(--ink);
+}
